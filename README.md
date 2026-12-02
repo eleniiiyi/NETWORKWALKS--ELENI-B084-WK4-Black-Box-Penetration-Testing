@@ -1,278 +1,101 @@
-# \# 🔐 Mediroza General Hospital – Penetration Testing Project
 
-# 
-
-# !\[Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-red)
-
-# !\[Assessment](https://img.shields.io/badge/Assessment-Black--Box%20Pentesting-blue)
-
-# !\[Training](https://img.shields.io/badge/Training-Networkwalks-green)
-
-# !\[Status](https://img.shields.io/badge/Project-Completed-success)
-
-# 
-
-# \## 📌 Project Overview
-
-# 
-
-# This repository documents my hands-on experience completing a \*\*Black-Box Penetration Testing and Vulnerability Assessment\*\* of the Mediroza General Hospital web application as part of the Networkwalks Week 4 cybersecurity training project.
-
-# 
-
-# The project focused on identifying security weaknesses, demonstrating their potential impact, investigating exposed resources, and documenting actionable remediation recommendations.
-
-# 
-
-# The assessment was completed across four milestones (M1–M4), progressing from initial reconnaissance and access testing to data analysis and professional penetration testing report preparation.
-
-# 
-
-# \## 🎯 Project Objectives
-
-# 
-
-# \- Identify exposed directories and potential attack surfaces.
-
-# \- Investigate authentication weaknesses and SQL injection vulnerabilities.
-
-# \- Assess access controls protecting sensitive PDF documents.
-
-# \- Examine PDF encryption and password strength.
-
-# \- Analyze document metadata for information disclosure.
-
-# \- Investigate exposed server directories and database backups.
-
-# \- Evaluate the potential exposure of confidential organizational information.
-
-# \- Document findings, risk levels, and remediation recommendations.
-
-# 
-
-# \## 🗂️ Project Milestones
-
-# 
-
-# \### M1 – Initial Access and Reconnaissance
-
-# 
-
-# \- Conducted initial website reconnaissance.
-
-# \- Examined `robots.txt` for exposed directories.
-
-# \- Investigated the patient login functionality.
-
-# \- Identified username enumeration.
-
-# \- Discovered SQL injection and authentication bypass.
-
-# \- Accessed the patient portal and identified three encrypted PDF reports.
-
-# 
-
-# \### M2 – Data Extraction and Password Recovery
-
-# 
-
-# \- Generated PDF hashes using the Networkwalks Hash Calculator.
-
-# \- Used the Networkwalks Password Cracker with its built-in wordlist.
-
-# \- Tested additional password combinations using a JTR wordlist provided by the instructor.
-
-# \- Recovered the PDF passwords and decrypted the third document for further analysis.
-
-# 
-
-# \### M3 – Deep Reconnaissance and Information Disclosure
-
-# 
-
-# \- Used ExifTool to examine PDF metadata.
-
-# \- Identified author and comment fields containing internal information.
-
-# \- Discovered a reference to a forgotten `/old` directory.
-
-# \- Investigated directory listing exposure.
-
-# \- Identified and retrieved an exposed SQL database backup.
-
-# \- Examined the database structure to identify sensitive organizational records.
-
-# 
-
-# \### M4 – Professional Penetration Testing Report
-
-# 
-
-# Prepared a structured penetration testing report documenting:
-
-# 
-
-# \- Executive Summary
-
-# \- Scope and Methodology
-
-# \- Findings and Proof of Exploitation
-
-# \- Risk Rating and Analysis
-
-# \- Recommendations and Remediation
-
-# \- Conclusion
-
-# 
-
-# \## 🛠️ Tools and Technologies
-
-# 
-
-# | Tool | Purpose |
-
-# |---|---|
-
-# | Web Browser | Website reconnaissance and access testing |
-
-# | cURL | Retrieving and examining robots.txt |
-
-# | Networkwalks Hash Calculator | Generating PDF hashes |
-
-# | Networkwalks Password Cracker | PDF password recovery |
-
-# | JTR Wordlist | Additional password testing |
-
-# | qpdf | PDF decryption |
-
-# | ExifTool | PDF metadata analysis |
-
-# | wget | Retrieving the database backup |
-
-# | SQL / Text Editor | Database backup inspection |
-
-# 
-
-# \## 🚨 Vulnerabilities Identified
-
-# 
-
-# The assessment identified seven security findings.
-
-# 
-
-# | No. | Vulnerability | Risk Rating |
-
-# |---|---|---|
-
-# | 1 | Username Enumeration | Medium |
-
-# | 2 | SQL Injection – Authentication Bypass | Critical |
-
-# | 3 | Unauthorized Access to Encrypted Patient PDFs | High |
-
-# | 4 | Weak PDF Password Protection | High |
-
-# | 5 | Sensitive Information Disclosure Through PDF Metadata | Medium |
-
-# | 6 | Exposed Backup Directory and Directory Listing | Critical |
-
-# | 7 | Exposure of Confidential Staff and Shareholder Information | Critical |
-
-# 
-
-# \### Risk Distribution
-
-# 
-
-# \- 🔴 Critical: 3
-
-# \- 🟠 High: 2
-
-# \- 🟡 Medium: 2
-
-# \- 🟢 Low: 0
-
-# 
-
-# \*\*Overall Risk Assessment: CRITICAL\*\*
-
-# 
-
-# \## 💡 Key Learning Outcomes
-
-# 
-
-# Through this project, I strengthened my practical understanding of:
-
-# 
-
-# \- Web application reconnaissance.
-
-# \- Authentication vulnerabilities and username enumeration.
-
-# \- SQL injection and authentication bypass.
-
-# \- PDF encryption and password recovery techniques.
-
-# \- Metadata analysis and information disclosure.
-
-# \- Directory listing and exposed backup risks.
-
-# \- SQL database inspection.
-
-# \- Vulnerability classification and risk assessment.
-
-# \- Professional penetration testing documentation.
-
-# 
-
-# One of my biggest takeaways was understanding how seemingly unrelated vulnerabilities can be chained together, potentially resulting in significant security exposure.
-
-# 
-
-# \## 📚 Learning Support and Acknowledgment
-
-# 
-
-# Throughout this project, I benefited from the instructor's guidance and the provided solution materials, which helped me understand the different testing phases, validate my approach, and learn from the challenges encountered during the exercises.
-
-# 
-
-# I'm grateful for the support and the opportunity to gain practical exposure to penetration testing concepts and tools.
-
-# 
-
-# 
-
-# \## ⚠️ Disclaimer
-
-# 
-
-# This project was conducted as part of an authorized educational cybersecurity training exercise.
-
-# 
-
-# All activities were intended strictly for learning and assessment purposes.
-
-# 
-
-# The techniques and findings documented here must not be used against systems, networks, or applications without explicit authorization from their owners.
-
-# 
-
-# No patient records, credentials, database backups, or other confidential information should be published in this repository.
-
-# 
-
-# \## 👩‍💻 Author
-
-# 
-
-# \*\*Eleni Yigrem\*\*
-
-# 
-
-# Training: Networkwalks – Batch B084
-
+# Mediroza General Hospital – Penetration Testing
+
+## Project Overview
+
+This project was completed as part of the Networkwalks Week 4 cybersecurity training.
+
+The assessment involved conducting a black-box penetration test on the Mediroza General Hospital website to identify security vulnerabilities and document their potential risks.
+
+## Objectives
+
+- Identify exposed directories and sensitive information.
+- Test website authentication mechanisms.
+- Identify SQL injection vulnerabilities.
+- Analyze password-protected PDF files.
+- Extract document metadata.
+- Investigate exposed backup files.
+- Document findings and assess security risks.
+
+## Methodology
+
+### M1 – Reconnaissance
+- Reviewed robots.txt.
+- Identified exposed directories.
+- Tested patient login functionality.
+- Identified username enumeration and SQL injection.
+- Accessed encrypted PDF reports after authentication bypass.
+
+### M2 – Password Analysis
+- Analyzed encrypted PDF files.
+- Used wordlists to test PDF passwords.
+- Used qpdf to decrypt PDF documents.
+
+### M3 – Metadata Analysis
+- Used ExifTool to extract PDF metadata.
+- Identified sensitive information in document metadata.
+- Discovered an exposed backup directory.
+- Investigated an exposed database backup.
+
+### M4 – Reporting
+- Documented identified vulnerabilities.
+- Classified findings according to severity.
+- Assessed potential security impacts.
+- Prepared the final penetration testing report.
+
+## Identified Vulnerabilities
+
+| No. | Vulnerability | Severity |
+|---|---|---|
+| 1 | Username Enumeration | Medium |
+| 2 | SQL Injection Resulting in Login Bypass | Critical |
+| 3 | Encrypted Patient PDFs Accessible After Authentication Bypass | High |
+| 4 | Weak PDF Passwords | High |
+| 5 | Sensitive PDF Metadata Exposure | Medium |
+| 6 | Exposed Backup Directory with Directory Listing | Critical |
+| 7 | Confidential Staff and Shareholder Information Exposure | Critical |
+
+## Risk Summary
+
+| Severity | Findings |
+|---|---:|
+| Critical | 3 |
+| High | 2 |
+| Medium | 2 |
+| Low | 0 |
+| Total | 7 |
+
+Overall Risk: Critical
+
+## Tools Used
+
+- Web Browser
+- cURL
+- Networkwalks Hash Calculator
+- Networkwalks Password Cracker
+- John the Ripper (JTR) Wordlist
+- qpdf
+- ExifTool
+- wget
+- SQL
+- Text Editor
+- ChatGPT
+
+## Key Learnings
+
+- Black-box penetration testing.
+- Website reconnaissance.
+- Authentication and SQL injection testing.
+- Password analysis and PDF decryption.
+- Metadata extraction.
+- Backup file investigation.
+- Vulnerability assessment and reporting.
+
+## Author
+
+Eleni Yigrem  
+Networkwalks – Batch B084
+
+## Disclaimer
+
+This project was conducted as an authorized educational exercise within the training scope. It is intended for learning and portfolio purposes only.
